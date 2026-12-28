@@ -1,29 +1,13 @@
-# Rumiru’s Art Commissions 🎨
+# rumiru-commission
 
-An interactive art commission website for Rumiru (rumiru_pls). All art starts with a mouse, with no AI-generated art.
+## Quick edits
 
-## Features
-- Sideways-scrolling category cards with a scroll indicator
-- Category gallery
-- “Commission me?” page
-- Fading sparkle cursor trail
-- Cream and maroon design
+- Commission categories, prices, and style images: `js/categories.js`
+- Main page structure/content: `index.html`
+- Main page styles: `css/main.css`
+- Main page behavior: `js/main.js`
+- Canvas/star effects: `js/effects.js`
+- Dedicated commission page: `commission.html`, `css/commission.css`, `js/commission-page.js`
+- Images/logos/payment QR codes: `commission levels/`, `images/`, `logo/`, `QR CODES/`
 
-## Commission Prices
-| Category | Price |
-|---|---|
-| Sketch style | $8 |
-| Head level | $10 |
-| Bust level | $15 |
-| Half/Full art | $20–40 |
-
-## Payment
-PayPal, Wise and GCash
-
-## Contact
-- Discord: rumimiru
-- Instagram: rumiru_pls
-- Ko-fi: rumiru_pls
-
-## Usage
-Please don’t steal, repost or feed the artwork to AI. All artwork belongs to its creator.
+In `js/categories.js`, array order controls "STYLE 1", "STYLE 2", and so on. Replace a path to change that style; add/remove array entries to add/remove styles.

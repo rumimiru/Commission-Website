@@ -3,7 +3,7 @@ window.CATS={
  // HEAD LEVEL — STYLE 1 is milo.jpg, STYLE 2 is slowpoke.png.
  head:{
   name:"Head Level",
-  price:"10$",
+  price:"13$",
   art:[
    "commission levels/head level/milo.jpg", // STYLE 1 — editable
    "commission levels/head level/slowpoke.png" // STYLE 2 — editable
@@ -12,7 +12,7 @@ window.CATS={
  // BUST LEVEL — STYLE 1 through STYLE 5.
  bust:{
   name:"Bust Level",
-  price:"15$",
+  price:"16$",
   main:"commission levels/bust level/futaba.png", // MAIN SHOWCASE IMAGE — STYLE 3
   art:[
    "commission levels/bust level/AQUA.png", // STYLE 1 — editable

@@ -169,7 +169,7 @@ function openCategory(key){
  $("categoryTitle").textContent=c.name;
  overlay.querySelector(".category-price").textContent=c.price;
  overlay.querySelector(".category-commission").dataset.category=key;
- overlay.querySelector(".category-grid").innerHTML=c.art.map((a,i)=>`<div class="card"><button class="art-open" type="button" data-src="${a}" data-alt="${c.name} style ${i+1}" aria-label="View ${c.name} style ${i+1} full size">${pic(a,c.name+" style "+(i+1))}</button><b>Style ${i+1}</b></div>`).join("");
+ overlay.querySelector(".category-grid").innerHTML=c.art.map((a,i)=>`<div class="card"><button class="art-open" type="button" data-src="${a}" data-alt="${c.name} style ${i+1}" aria-label="View ${c.name} style ${i+1} full size">${pic(a,c.name+" style "+(i+1))}</button></div>`).join("");
  overlay.hidden=false;
  document.body.classList.add("overlay-open");
  closeOverlay.focus();
