@@ -1,0 +1,307 @@
+/* =========================================================
+   MAIN PAGE STYLES
+   Sections: theme/reset, landing, showcase, overlays,
+   TOS, donation, About, footer, responsive overrides.
+   ========================================================= */
+:root{color-scheme:light;--c:#fffdf5;--m:#764043;--t:#f1e4d4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--c);color:#000;font-family:Poppins,sans-serif;text-align:center}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid #e0a84e;outline-offset:3px}
+nav{display:flex;justify-content:center;padding:28px 8px;font-size:13px}
+nav a{padding:0 clamp(10px,4vw,42px)}
+nav a+a{border-left:2px solid #000}
+nav a{transition:transform .28s cubic-bezier(.2,1.7,.4,1),color .2s}
+nav a:hover{color:var(--m);font-weight:700;transform:scale(1.18)}
+.hero{min-height:calc(100svh - 72px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 0 54px;overflow:hidden}
+.hero>p:first-child{font-size:clamp(15px,2vw,18px);margin-bottom:4px}
+h1{font:400 clamp(52px,11vw,104px)/.95 Montserrat,sans-serif;width:100%;text-align:center;letter-spacing:.015em;margin:8px 0 18px}
+.band{background:var(--m);color:var(--t);width:min(720px,82vw);text-align:center;margin:0 auto 16px;font:700 clamp(24px,4vw,34px)/1.55 Montserrat,sans-serif;letter-spacing:.025em;box-shadow:0 10px 24px #76404330}
+.commission-letter{display:inline-block;cursor:default;transform-origin:center bottom;transition:transform .25s cubic-bezier(.2,1.8,.4,1),color .18s,text-shadow .18s}
+.commission-letter:hover{transform:scale(1.08) translateY(-1px);animation:commission-rainbow 4.5s ease-in-out infinite;text-shadow:0 2px 5px #0004}
+.commission-letter.space{width:.28em}
+@keyframes commission-rainbow{
+0%,100%{color:#ff6b6b}
+16%{color:#ffd93d}
+33%{color:#6bcb77}
+50%{color:#4d96ff}
+66%{color:#845ef7}
+83%{color:#ff70b7}
+}
+.slots{font-size:13px;letter-spacing:1px;margin-top:22px}
+.cta{display:inline-block;background:var(--m);color:var(--t);font-weight:700;font-size:18px;padding:8px 36px;border-radius:30px;margin:8px 0 20px;box-shadow:0 8px 18px #76404335}
+.cta{transition:transform .32s cubic-bezier(.2,1.8,.4,1),filter .2s,box-shadow .2s}
+.cta:hover{filter:brightness(1.14);transform:scale(1.12);box-shadow:0 12px 24px #76404355}
+.cta:active{transform:scale(.96)}
+.note{font-size:11px}
+.note:after{content:"";display:block;width:64px;margin:6px auto;border-top:1px solid #777}
+.social{display:flex;gap:6px;justify-content:center}
+.social a{display:inline-flex;transition:transform .32s cubic-bezier(.2,1.8,.4,1)}
+.social a:hover{transform:scale(1.28) rotate(-5deg)}
+.social img{height:22px;transition:filter .2s}
+.social a:hover img{filter:drop-shadow(0 4px 3px #76404355)}
+.fade{height:220px;background:linear-gradient(var(--c),var(--m))}
+.dark{background:var(--m);color:var(--t)}
+#showcase{padding:0 0 110px}
+/* === ABOUT ME === */
+h2{font:400 clamp(20px,4.2vw,34px)/1.4 Lora,serif;letter-spacing:.12em;color:var(--c);margin-bottom:28px}
+h2 span{display:inline-block;padding:0}
+h2 span::before{display:none}
+.row{display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;width:calc(100% - 32px);max-width:980px;margin:0 auto;padding:14px 8px 22px;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.row>.card{flex:0 0 min(228px,70vw);scroll-snap-align:start;transition:transform .32s cubic-bezier(.2,1.8,.4,1),filter .2s;transform-origin:center bottom}
+.row>.card:hover,.row>.card:focus-visible{transform:translateY(-4px) scale(1.015);filter:drop-shadow(0 10px 8px #24101355)}
+.row>.card:active{transform:translateY(-2px) scale(.99)}
+.card b{font-family:Montserrat,sans-serif}
+.card small{color:var(--t);opacity:.85}
+.ph{background:#fff;color:#000;display:grid;place-items:center;font-size:12px;font-weight:700;box-shadow:4px 6px 16px #0004;width:100%;height:287px;overflow:hidden}
+.ph img{width:100%;height:100%;max-height:none;object-fit:contain;transform:none}
+.card b,.card small{display:block;margin-top:6px}
+.card b{min-height:20px}
+.card small{min-height:18px}
+.track{width:228px;height:21px;border:2px solid var(--t);border-radius:20px;margin:6px auto;position:relative;cursor:pointer;touch-action:none}
+.thumb{position:absolute;top:0;bottom:0;left:0;background:var(--c);border-radius:20px}
+.info{padding:50px 20px;max-width:640px;margin:auto}
+.info h3{font:700 24px Montserrat,sans-serif;color:var(--m);margin-bottom:10px}
+/* === ABOUT ME === */
+.about-section{min-height:650px;background:var(--c);color:#241013;display:grid;grid-template-columns:minmax(260px,.75fr) minmax(420px,1.25fr);align-items:center;gap:45px;padding:70px 7vw;position:relative}
+.about-copy{color:#000;position:relative;z-index:4}
+.about-copy h2{font:italic 800 48px Montserrat,sans-serif;margin:0 0 18px;color:#000}
+.about-copy p{font:400 20px/1.55 Poppins,sans-serif;margin:0 0 26px;color:#000}
+.philippines-trigger{display:inline-block;cursor:pointer;transition:transform .28s cubic-bezier(.2,1.8,.4,1)}
+.philippines-trigger:hover,.philippines-trigger:focus-visible{transform:scale(1.06);animation:philippines-rainbow 2.8s ease-in-out infinite}
+@keyframes philippines-rainbow{
+0%,100%{color:#0038a8;text-shadow:0 2px #fff}
+33%{color:#fff;text-shadow:0 2px #ce1126}
+66%{color:#ce1126;text-shadow:0 2px #fcd116}
+}
+.about-side-art{width:100%;max-height:520px;object-fit:contain;background:transparent;justify-self:center}
+@media(max-width:900px){
+.about-section{grid-template-columns:1fr 1.4fr;padding:50px 24px}
+.about-side-art{max-height:420px}
+.about-copy h2{font-size:38px}
+.about-copy p{font-size:17px}
+}
+@media(max-width:600px){
+.about-section{grid-template-columns:1fr}
+.about-side-art{max-width:320px;justify-self:center}
+}
+/* === FOOTER === */
+.site-footer{background:#241013;color:var(--c);padding:24px 7vw 14px;text-align:center}
+.site-footer h2{font:italic 800 26px Montserrat,sans-serif;margin:0 0 10px}
+.footer-links{display:flex;justify-content:center;align-items:center;gap:22px;flex-wrap:wrap}
+.footer-links a{display:inline-grid;place-items:center;width:44px;height:44px;color:var(--c);transition:transform .28s cubic-bezier(.2,1.8,.4,1)}
+.footer-links a:hover,.footer-links a:focus-visible{transform:scale(1.16)}
+.footer-links img{width:44px;height:44px;object-fit:contain}
+.site-footer small{display:block;margin-top:12px;opacity:.75;font-size:12px}
+@media(max-width:600px){
+.footer-links{gap:14px}
+}
+.tos-donation-fade{height:180px;background:linear-gradient(to bottom,var(--m) 0%,#764043 55%,#caaeb0 82%,var(--c) 100%)}
+/* === DONATION === */
+.donate-section{background:var(--c);color:#241013;text-align:center;padding:70px 20px 82px;min-height:520px;position:relative;margin-top:0}
+.donate-section::before{display:none}
+.donate-section h2{font:italic 800 34px Montserrat,sans-serif;letter-spacing:.01em;margin:0 0 2px}
+.donate-section h3{font:italic 800 30px Montserrat,sans-serif;margin:0 0 38px}
+.donate-section p{font:italic 400 22px/1.35 Montserrat,sans-serif;max-width:620px;margin:0 auto 22px}
+.donate-button{display:inline-block;margin-top:12px;padding:13px 38px;border-radius:30px;background:var(--m);color:var(--c);font:700 17px Montserrat,sans-serif;text-decoration:none;box-shadow:0 8px 18px #24101355;transition:transform .32s cubic-bezier(.2,1.8,.4,1),box-shadow .2s}
+.donate-button:hover,.donate-button:focus-visible{transform:scale(1.1);box-shadow:0 12px 24px #24101366}
+.donate-button:active{transform:scale(.96)}
+/* === WALLET QR PAGE === */
+.wallet-page{min-height:100vh;background:var(--m);color:var(--c);display:grid;grid-template-columns:minmax(300px,.9fr) minmax(420px,1fr);gap:70px;align-items:center;padding:70px 8vw;position:relative}
+.wallet-page[hidden]{display:none}
+.wallet-back{position:absolute;top:30px;left:28px;color:#fff;font:700 54px/1 Montserrat,sans-serif}
+.wallet-info h2{font:italic 800 42px Montserrat,sans-serif;margin:0 0 22px}
+.wallet-list{display:flex;align-items:center;gap:18px}
+.wallet-list button,.wallet-list a{display:block;border:0;background:none;padding:0;width:82px;height:82px;transition:transform .28s cubic-bezier(.2,1.8,.4,1)}
+.wallet-list button:hover,.wallet-list a:hover{transform:scale(1.12)}
+.wallet-list img{width:100%;height:100%;object-fit:contain}
+.wallet-info p{max-width:460px;font:italic 800 25px/1.25 Montserrat,sans-serif;text-align:center;margin:50px 0 0}
+.wallet-qr{width:min(520px,42vw);aspect-ratio:1;background:#fffdf5;display:grid;place-items:center;position:relative;overflow:hidden}
+.wallet-qr span{font:italic 800 38px Montserrat,sans-serif;color:#000;text-align:center}
+.wallet-qr img{display:none;width:82%;height:82%;object-fit:contain}
+.wallet-qr.has-qr span{display:none}
+.wallet-qr.has-qr img{display:block}
+@media(max-width:800px){
+.wallet-page{grid-template-columns:1fr;gap:35px;padding:70px 20px 30px}
+.wallet-qr{width:min(520px,88vw);justify-self:center}
+.wallet-info h2{font-size:32px}
+.wallet-info p{font-size:20px}
+}
+@media(max-width:600px){
+.donate-section{padding:52px 18px 62px}
+.donate-section h2{font-size:27px}
+.donate-section h3{font-size:24px}
+.donate-section p{font-size:18px}
+}
+/* === TOS === */
+.tos-section{background:var(--m);color:var(--c);padding:72px 7vw 48px;text-align:left;min-height:0;overflow:visible}
+.tos-section>h2{font:400 38px Lora,serif;letter-spacing:.16em;text-align:center;margin:0 0 20px}
+.tos-section>h2::after{content:"";display:block;width:min(500px,55%);height:1px;background:var(--c);margin:10px auto 0}
+.tos-columns{display:grid;grid-template-columns:1fr 1fr;gap:52px;max-width:1100px;margin:auto}
+.tos-columns h3{font:700 16px Montserrat,sans-serif;margin:12px 0 5px}
+.tos-columns ul{margin:0;padding-left:22px;font-size:14px;line-height:1.22}
+.tos-columns li{margin:3px 0}
+.tos-prompt{display:flex;align-items:flex-end;flex-direction:row;gap:14px;position:relative;left:auto;bottom:auto;margin:24px 0 0;width:max-content;clear:both}
+.tos-section{position:relative}
+.tos-dog{width:130px}
+.tos-summary{display:block;border:0;background:none;color:var(--c);font:700 18px Montserrat,sans-serif;text-align:left;margin:0;cursor:pointer}
+.tos-summary strong{text-decoration:underline}
+.tos-dog-button{border:0;background:none;padding:0;cursor:pointer;align-self:flex-end}
+.tos-dog{display:block;transform-origin:bottom center;transition:transform .28s cubic-bezier(.2,1.8,.4,1)}
+.tos-prompt:hover .tos-dog{transform:scale(1.06)}
+.tos-dog.is-bouncing{animation:tos-dog-bounce .62s cubic-bezier(.2,.8,.3,1)}
+@keyframes tos-dog-bounce{
+0%,100%{transform:translateY(0)}
+35%{transform:translateY(-28px)}
+65%{transform:translateY(-6px)}
+82%{transform:translateY(-14px)}
+}
+@media(max-width:800px){
+.tos-columns{grid-template-columns:1fr;gap:0}
+.tos-section{padding:56px 20px 48px;min-height:0}
+.tos-section>h2{font-size:28px;letter-spacing:.08em}
+.tos-prompt{position:relative;left:auto;bottom:auto;margin:20px 0 0;gap:8px;width:max-content}
+.tos-dog{width:110px}
+.donate-section{padding-top:180px}
+.tos-donation-fade{height:120px}
+}
+.back{position:absolute;top:16px;left:20px;font-size:40px;color:#fff;line-height:1;transition:transform .32s cubic-bezier(.2,1.8,.4,1)}
+.back:hover{transform:scale(1.35)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:20px;max-width:860px;margin:30px auto}
+.title{font:italic 800 clamp(30px,6vw,46px) Montserrat,sans-serif;color:#fff}
+.detail{display:flex;flex-wrap:wrap;gap:40px;justify-content:center;max-width:1200px;margin:auto;text-align:left;font-family:Montserrat,sans-serif;font-style:italic;color:#f7f3fa}
+.art{position:relative;width:min(500px,100%);align-self:flex-start}
+.sticker{position:absolute;font-weight:800;color:#fff;-webkit-text-stroke:8px #000;paint-order:stroke fill;white-space:nowrap}
+.cat{top:-28px;left:-12px;transform:rotate(-11deg);font-size:clamp(34px,7vw,62px)}
+.price{bottom:-30px;right:-14px;transform:rotate(-9deg);font-size:clamp(44px,9vw,86px)}
+.contacts{max-width:640px;min-width:0;overflow-wrap:anywhere;line-height:1.9}
+.contacts h3{font-size:clamp(28px,4vw,40px)}
+.contacts h3+h4{font-size:26px}
+.contacts h4{font-size:26px;margin-top:20px}
+.contacts a{transition:color .2s,transform .2s;display:inline-block}
+.contacts a:hover{text-decoration:underline;color:#ffd978;transform:scale(1.04)}
+.pay{max-width:232px;width:100%}
+.dog{display:block;margin:30px 0 -40px auto;width:200px}
+.plis{display:flex;align-items:center;justify-content:flex-end;font-weight:700}
+.plis img{width:200px;margin-bottom:-40px;margin-right:-20px}
+img{max-width:100%}
+h1{overflow-wrap:anywhere}
+@media(max-width:600px){
+nav{padding:16px 4px;font-size:12px}
+nav a{flex:1;padding:12px 2px}
+.hero{min-height:calc(100svh - 58px);padding:20px 12px 32px}
+.hero h1{font-size:clamp(34px,13vw,58px);line-height:.98;width:100%;max-width:100%;margin:10px 0 16px;letter-spacing:.005em;white-space:nowrap;overflow-wrap:normal}
+.band{width:100%;margin:0 auto 14px;font-size:clamp(21px,7vw,28px)}
+.cta{padding:12px 32px}
+.social{gap:18px}
+.social img{height:28px}
+.fade{height:120px}
+h2{letter-spacing:.06em;padding:0 8px}
+h2 span{border:0;padding:0}
+h2 span::before{display:none}
+.row{width:100%;max-width:none;padding:0 16px 22px;scroll-padding:0 16px}
+.card{flex-basis:66vw}
+.track{height:24px}
+#view{padding:72px 16px 40px}
+.back{padding:4px 12px;left:6px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid .card:hover{transform:none}
+.detail{gap:52px}
+.sticker{-webkit-text-stroke-width:6px}
+.cat{left:-4px}
+.price{right:-4px}
+.contacts{width:100%;font-size:14px}
+.contacts h3+h4,.contacts h4{font-size:21px}
+.plis img{width:150px;margin-right:-16px}
+}
+@media(max-width:360px){
+.hero h1{font-size:11.5vw}
+}
+/* === CANVAS / EFFECTS === */
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+#home,#view{position:relative;z-index:1}
+.category-overlay{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;background:#24101355;backdrop-filter:blur(9px)}
+.category-overlay[hidden]{display:none}
+.category-dialog{width:min(1120px,96vw);max-height:88vh;overflow:hidden;background:#764043f2;color:var(--t);border:0;border-radius:4px;padding:28px 36px 34px;box-shadow:0 20px 60px #0007;position:relative}
+.category-close{position:absolute;top:10px;right:16px;font:700 38px/1 Montserrat,sans-serif;color:var(--t);transition:transform .2s}
+.category-close:hover{transform:scale(1.15)}
+.category-dialog h2{margin:0 0 8px;padding:0;color:var(--c);font:italic 800 30px Montserrat,sans-serif;letter-spacing:.02em}
+.category-price{margin-bottom:22px;font-size:12px;font-weight:700}
+.category-grid{display:flex;flex-wrap:nowrap;justify-content:flex-start;align-items:flex-start;gap:22px;max-width:none;width:100%;margin:0 auto;overflow-x:auto;overflow-y:hidden;padding:18px 4px 22px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.category-grid::-webkit-scrollbar{display:none}
+.category-grid .card{width:min(300px,28vw);flex:0 0 min(300px,28vw);scroll-snap-align:start;transition:transform .32s cubic-bezier(.2,1.8,.4,1),filter .2s,opacity .55s ease;transform-origin:center bottom}
+.category-grid .card:hover,.category-grid .card:focus-within{transform:translateY(-7px) scale(1.035);filter:drop-shadow(0 12px 10px #24101355)}
+.category-grid .card:active{transform:translateY(-3px) scale(.99)}
+.category-grid .ph{min-height:0;width:100%;height:360px;aspect-ratio:auto}
+.category-grid .ph img{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;transform:none}
+.category-grid .card b{font-size:12px}
+.category-grid .art-open{display:block;padding:0;background:none;cursor:zoom-in}
+.category-commission{display:block;margin:4px auto 18px;padding:8px 36px!important;border-radius:30px!important;background:var(--c)!important;color:var(--m)!important;box-shadow:0 5px 14px #24101355;font:700 18px Montserrat,sans-serif!important;line-height:1.35!important}
+.category-price{margin-bottom:8px;font-size:22px;font-weight:700}
+.commission-overlay{position:fixed;inset:0;z-index:30;display:grid;place-items:center;background:#764043;padding:24px;overflow:hidden}
+.commission-overlay[hidden]{display:none}
+.commission-dialog{width:min(900px,94vw);height:min(576px,82vh);display:grid;grid-template-columns:420px 1fr;gap:32px;align-items:center;position:relative;color:var(--t);font-family:Montserrat,sans-serif;border-top:2px solid #f1e4d488;border-bottom:2px solid #f1e4d488;padding:22px 30px;transform:translateY(32px)}
+.commission-back{position:absolute;left:-10px;top:-15px;color:#fff;font:700 54px/1 Montserrat,sans-serif}
+.commission-art{position:relative;width:318px;height:410px;justify-self:end}
+.commission-art img{display:block;width:318px;height:410px;object-fit:contain;background:#fffdf5}
+.commission-art-title{position:absolute;top:-32px;left:-36px;width:340px;font:italic 800 38px Montserrat,sans-serif;transform:rotate(-8deg);text-shadow:3px 3px #000}
+.commission-art-price{position:absolute;right:-18px;bottom:-26px;font:italic 800 70px Montserrat,sans-serif;color:#fff;-webkit-text-stroke:5px #000;paint-order:stroke fill}
+.commission-info{text-align:left;align-self:center;position:relative;padding:0 0 72px}
+.commission-info h2{color:var(--c);font:italic 800 36px Montserrat,sans-serif;letter-spacing:.01em;margin:0 0 18px}
+.commission-info h3{font:italic 800 23px Montserrat,sans-serif;margin:18px 0 8px}
+.commission-info p{font-size:14px;line-height:1.55}
+.commission-pay{width:240px;height:78px;margin-top:6px;display:flex;align-items:center;gap:12px}
+.commission-pay img{display:block;width:54px;height:54px;object-fit:contain}
+.commission-dog{position:absolute;right:-18px;bottom:-68px;width:180px;display:flex;align-items:flex-end;justify-content:flex-end;font-weight:700}
+.commission-dog img{width:150px}
+.commission-dog span{margin:0 4px 22px 0}
+body.commission-open #home,body.commission-open #categoryOverlay{filter:blur(4px)}
+.category-track{width:min(620px,82%);height:21px;border:2px solid var(--t);border-radius:20px;margin:2px auto 0;position:relative;cursor:pointer;touch-action:none}
+.category-thumb{position:absolute;top:0;bottom:0;left:0;background:var(--t);border-radius:20px}
+.category-grid .art-open:hover .ph{filter:brightness(1.06);box-shadow:0 8px 22px #0008}
+
+body.overlay-open #home{filter:blur(5px);pointer-events:none}
+body.overlay-open{overflow:hidden}
+
+@media(max-width:600px){
+.category-overlay{padding:12px}
+.category-dialog{width:94vw;max-height:84vh;padding:24px 14px 28px}
+.category-grid{gap:14px;padding:4px 8px 18px}
+.category-grid .card{width:72vw;flex-basis:72vw}
+.category-grid .ph{height:min(58vh,420px)}
+.lightbox-scroll{padding:42px 18px}
+.lightbox-scroll img{max-width:88vw;max-height:78vh}
+.commission-overlay{padding:18px}
+.commission-dialog{grid-template-columns:1fr;gap:28px;height:auto;min-height:0;padding:24px 14px;overflow:auto;border:0;transform:none}
+.commission-back{left:0}
+.commission-art{justify-self:center;width:min(260px,70vw)}
+.commission-art img{height:330px}
+.commission-art-title{left:-10px;font-size:28px}
+.commission-art-price{font-size:54px}
+.commission-info h2{font-size:30px}
+.commission-dog{right:-8px;bottom:-48px;width:150px}
+.commission-dog img{width:120px}
+.commission-pay{width:220px;height:72px}
+}
+
+.art-lightbox{position:fixed;inset:0;z-index:40;display:grid;background:#12090be8}
+.art-lightbox[hidden]{display:none}
+.lightbox-scroll{width:100%;height:100%;overflow:hidden;display:grid;place-items:center;padding:56px}
+.lightbox-scroll img{display:block;width:auto;height:auto;max-width:min(82vw,900px);max-height:82vh;margin:auto;object-fit:contain;box-shadow:0 18px 60px #000b}
+.lightbox-scroll.original img{max-width:min(82vw,900px);max-height:82vh;margin:auto}
+.lightbox-close{position:fixed;z-index:41;top:14px;right:18px;width:44px;height:44px;border-radius:50%;background:#fffdf5;color:#764043;font:700 30px/1 Montserrat,sans-serif;box-shadow:0 4px 16px #0007}
+.lightbox-original{display:none}
+body.lightbox-open{overflow:hidden}
+body.lightbox-open .category-overlay{pointer-events:none}
+
+@media(prefers-reduced-motion:reduce){
+nav a,.cta,.social a,.back,.contacts a{transition:none}
+nav a:hover,.cta:hover,.social a:hover,.back:hover,.contacts a:hover{transform:none}
+.commission-letter{transition:none}
+.commission-letter:hover{animation:none;transform:scale(1.04);color:#764043}
+.category-grid .card,.category-grid .card:hover,.category-grid .card:focus-within,.category-grid .card:active{transition:none;transform:none}
+.card,.card:hover,.card:focus-visible,.card:active{transition:none;transform:none}
+}

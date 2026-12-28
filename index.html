@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>rumiru_pls art commission</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;1,600;1,700;1,800&family=Poppins:wght@400;700&family=Lora&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div id="home">
+<!-- MAIN PAGE: navigation and landing hero -->
+<nav><a href="#showcase">Showcase</a><a href="#tos">TOS</a><a href="#donate">Donate</a><a href="#about">About Me</a></nav>
+<header class="hero">
+<p>Hellooooo! I’m</p><h1>RUMIRU_PLS</h1>
+<div class="band" id="commissionBand" aria-label="Art Commission">ART COMMISSION</div>
+<p>I use <b>mouse</b> to draw your piece</p>
+<p class="slots">SLOTS AVAILABLE: <span id="slots"></span></p>
+<a class="cta" href="#showcase">Commission Me?</a>
+<p class="note">Every artwork is handmade. Strictly No AI-generated artworks.</p>
+<div class="social">
+<a aria-label="Facebook" id="fb"><img src="logo/facebook.png" alt=""></a>
+<a aria-label="TikTok" id="tt"><img src="logo/tiktok.png" alt=""></a>
+<a aria-label="Instagram" href="https://instagram.com/rumiru_pls/" target="_blank" rel="noopener"><img src="logo/instagram.png" alt=""></a>
+<a aria-label="Ko-fi" href="https://ko-fi.com/rumiru_pls" target="_blank" rel="noopener"><img src="logo/kofi.webp" alt=""></a>
+</div>
+</header>
+<div class="fade"></div>
+<!-- ART SHOWCASE: card data and styles are editable in js/categories.js -->
+<section id="showcase" class="dark">
+<h2><span>ART SHOWCASE</span> &amp; PRICINGS</h2>
+<div class="row" id="row"></div>
+<div class="track" id="track" aria-hidden="true"><div class="thumb" id="thumb"></div></div>
+</section>
+<!-- EMBEDDED TOS -->
+<section id="tos" class="tos-section">
+ <h2>Terms of Services</h2>
+ <div class="tos-columns">
+  <div>
+   <h3>1. Payment</h3>
+   <ul><li>Full payment is required after the sketch has been approved.</li><li>I will not begin the final illustration until payment has been received.</li><li>Accepted payment methods: PayPal, Wise, GCash.</li></ul>
+   <h3>2. Turnaround Time</h3>
+   <ul><li>Commissions are usually completed within 1–2 weeks after payment.</li><li>Turnaround time may vary depending on complexity and workload.</li><li>Delays will be communicated as early as possible.</li></ul>
+   <h3>3. Revisions</h3>
+   <ul><li>Revisions are allowed during the sketch stage.</li><li>Please communicate desired changes before approving the sketch.</li><li>Major changes after approval may require additional fees.</li></ul>
+   <h3>4. Refunds &amp; Cancellations</h3>
+   <ul><li>Please be certain before placing a commission.</li><li>Refunds are not available once work on the final illustration has started.</li><li>If I cannot complete a commission, a refund may be discussed.</li></ul>
+  </div>
+  <div>
+   <h3>5. Content &amp; Requests</h3>
+   <ul><li>NSFW, sketches, and special requests are negotiable based on nature and complexity.</li><li>I reserve the right to decline commissions I am uncomfortable with or unable to complete.</li></ul>
+   <h3>6. Client Responsibilities</h3>
+   <ul><li>Clients must provide clear references and detailed descriptions.</li><li>Please communicate preferences and corrections clearly.</li><li>Delayed responses or missing references may affect completion dates.</li></ul>
+   <h3>7. Artwork Usage &amp; Rights</h3>
+   <ul><li>Artwork is for personal purposes unless commercial use is agreed upon.</li><li>Do not resell, redistribute, or modify artwork without permission.</li><li>I retain the right to display commissioned work in my portfolio and social media unless agreed otherwise.</li></ul>
+   <h3>8. Communication</h3>
+   <ul><li>I will keep clients updated throughout the commission.</li><li>Please be respectful and patient; I will respond and provide updates as soon as possible.</li><li>By commissioning me, you acknowledge and agree to these terms.</li></ul>
+  </div>
+ </div>
+ <div class="tos-prompt">
+   <button class="tos-dog-button" type="button" aria-label="Squeak the dog"><img class="tos-dog" src="images/dog.png" alt=""></button>
+  <button class="tos-summary" type="button">Psst. Too lazy to read?<br><strong>Click me!</strong></button>
+  <audio class="tos-dog-squeak" preload="auto" src="sound effects/Squeaky Toy Sound Effect.mp3"></audio>
+ </div>
+</section>
+ <div class="tos-donation-fade" aria-hidden="true"></div>
+<!-- DONATION -->
+<section id="donate" class="donate-section">
+ <h2>DONATIONS ARE ACCEPTED</h2>
+ <h3>Support My Journey :3</h3>
+ <p>Every little tip helps me keep going and grow as an artist.</p>
+ <p>Give only if you'd like to. Just being here already means a lot!</p>
+ <button class="donate-button" type="button">DONATE as the GOAT</button>
+</section>
+<!-- ABOUT ME -->
+<section id="about" class="about-section">
+ <img class="about-side-art" src="images/meme.png" alt="">
+ <div class="about-copy">
+  <h2>About me:</h2>
+  <p5>Hi, I’m Rumiru! I’m an IT student and artist from the <span class="philippines philippines-trigger" role="button" tabindex="0">Philippines</span>. Uy <span class="philippines philippines-trigger" role="button" tabindex="0">PHILIPPINES</span>!</p5>
+  <br><br>
+  <p5>I love gaming, stargazing, penguins, and drawings!</p5>
+  <br><br>
+  <p5>No AI-generated art, just me, my mouse and you.</p5>
+  <br><br>
+  <p5>Please respect artists: Don’t feed my art to AI, and don’t steal or repost it without permission and proper credit. The same goes for other artists’ work.</p5>
+  <br><br>
+  <p5>Thanks for stopping by, and feel free to check out for more!</p5>
+  <br><br>
+  <p5>(also looking for work hi)</p5>
+ </div>
+</section>
+ <!-- FOOTER / CONTACTS -->
+ <footer class="site-footer">
+  <h2>Contact Rumiru</h2>
+  <div class="footer-links">
+    <a href="https://discord.com/" target="_blank" rel="noopener" aria-label="Discord rumimiru"><img src="logo/discord.png" alt=""></a>
+    <a href="https://instagram.com/rumiru_pls/" target="_blank" rel="noopener" aria-label="Instagram @rumiru_pls"><img src="logo/instagram.png" alt=""></a>
+    <a href="https://ko-fi.com/rumiru_pls" target="_blank" rel="noopener" aria-label="Ko-fi"><img src="logo/kofi.webp" alt=""></a>
+    <a href="mailto:shincine104@gmail.com" aria-label="Email shincine104@gmail.com"><img src="logo/gmail.png" alt=""></a>
+  </div>
+  <small>&copy; rumiru_pls</small>
+ </footer>
+</div>
+<section id="wallets" class="wallet-page" hidden>
+ <button class="wallet-back" type="button" aria-label="Back to donation">&#8249;</button>
+ <div class="wallet-info">
+  <h2>Wallets Available:</h2>
+  <div class="wallet-list">
+   <button type="button" data-qr="QR CODES/paypal_qr.png" aria-label="Show PayPal QR"><img src="logo/paypal.png" alt="PayPal"></button>
+   <button type="button" data-qr="QR CODES/wise_qr.png" aria-label="Show Wise QR"><img src="logo/wise.png" alt="Wise"></button>
+   <button type="button" data-qr="QR CODES/gcash_qr.jpg" aria-label="Show GCash QR"><img src="logo/gcash.png" alt="GCash"></button>
+   <a href="https://ko-fi.com/rumiru_pls" target="_blank" rel="noopener" aria-label="Ko-fi"><img src="logo/kofi.webp" alt="Ko-fi"></a>
+  </div>
+  <p>Send me your proof of donation at IG and I’ll draw you a personalized thank-you surprise O_O</p>
+ </div>
+ <div class="wallet-qr"><span>QR CODE HERE</span><img alt="Selected wallet QR"></div>
+</section>
+<div id="categoryOverlay" class="category-overlay" hidden>
+ <div class="category-dialog" role="dialog" aria-modal="true" aria-labelledby="categoryTitle">
+  <button class="category-close" type="button" aria-label="Close category">&times;</button>
+  <h2 id="categoryTitle"></h2>
+  <p class="category-price"></p>
+  <button class="category-commission cta" type="button">Commission Me?</button>
+  <div class="category-grid"></div>
+  <div class="category-track" aria-hidden="true"><div class="category-thumb"></div></div>
+ </div>
+</div>
+<div id="commissionOverlay" class="commission-overlay" hidden>
+ <div class="commission-dialog" role="dialog" aria-modal="true" aria-labelledby="commissionTitle">
+  <button class="commission-back" type="button" aria-label="Back to category">&#8249;</button>
+  <div class="commission-art"><img alt=""><span class="commission-art-title"></span><span class="commission-art-price"></span></div>
+  <div class="commission-info">
+   <h2 id="commissionTitle">COMMISSION ME?</h2>
+   <h3>Active Contacts:</h3>
+   <p><b>Discord:</b> rumimiru</p>
+   <p><b>Instagram:</b> <a href="https://instagram.com/rumiru_pls/" target="_blank" rel="noopener">instagram.com/rumiru_pls/</a></p>
+   <p><b>Ko-fi:</b> <a href="https://ko-fi.com/rumiru_pls" target="_blank" rel="noopener">ko-fi.com/rumiru_pls</a></p>
+   <p><b>Gmail:</b> <a href="mailto:shincine104@gmail.com">shincine104@gmail.com</a></p>
+   <h3>Payments Available:</h3>
+   <div class="commission-pay" aria-label="Available payment methods">
+    <img src="logo/paypal.png" alt="PayPal">
+    <img src="logo/wise.png" alt="Wise">
+    <img src="logo/gcash.png" alt="GCash">
+   </div>
+   <div class="commission-dog"><span>plis</span><img src="images/dog.png" alt=""></div>
+  </div>
+ </div>
+</div>
+<div id="artLightbox" class="art-lightbox" hidden>
+ <button class="lightbox-close" type="button" aria-label="Close full-size image">&times;</button>
+ <div class="lightbox-scroll"><img alt=""></div>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script src="js/categories.js"></script>
+<script src="js/main.js"></script>
+<script src="js/effects.js"></script>
+</body>
+</html>

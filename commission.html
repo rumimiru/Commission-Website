@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Commission rumiru_pls</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;1,600;1,700;1,800&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/commission.css">
+</head>
+<body>
+<canvas id="commissionStars" aria-hidden="true"></canvas>
+<main class="commission-page">
+ <a class="exit" href="index.html#showcase" aria-label="Exit commission page">&times;</a>
+ <div class="commission-frame">
+  <section class="art-column">
+   <h1 id="categoryTitle">Commission</h1>
+   <button class="category-prev" type="button" aria-label="Previous commission category">&#8249;</button>
+   <button class="category-next" type="button" aria-label="Next commission category">&#8250;</button>
+    <div class="art-stage">
+     <img id="categoryArt" src="" alt="">
+     <img id="categoryArtNext" src="" alt="" aria-hidden="true">
+    </div>
+   <div id="categoryPrice" class="price"></div>
+  </section>
+  <section class="info-column">
+   <h2>COMMISSION ME?</h2>
+   <h3>Active Contacts:</h3>
+   <p><b>Discord:</b> rumimiru</p>
+   <p><b>Instagram:</b> <a href="https://instagram.com/rumiru_pls/" target="_blank" rel="noopener">instagram.com/rumiru_pls/</a></p>
+   <p><b>Ko-fi:</b> <a href="https://ko-fi.com/rumiru_pls" target="_blank" rel="noopener">ko-fi.com/rumiru_pls</a></p>
+   <p><b>Gmail:</b> <a href="mailto:shincine104@gmail.com">shincine104@gmail.com</a></p>
+   <h3>Payments Available:</h3>
+   <div class="payments" aria-label="Available payment methods">
+    <img src="logo/paypal.png" alt="PayPal">
+    <img src="logo/wise.png" alt="Wise">
+    <img src="logo/gcash.png" alt="GCash">
+   </div>
+   <h3 class="check-title">Check:</h3>
+   <nav class="policy-nav" aria-label="Information">
+    <a href="index.html#tos">TOS</a>
+    <a href="index.html#donate">Donate</a>
+   </nav>
+  </section>
+  <button class="dog-note" type="button" aria-label="Squeak the dog">
+   <span>plis</span><img src="images/dog.png" alt="">
+  </button>
+  <audio id="dogSqueak" preload="auto" src="sound effects/Squeaky Toy Sound Effect.mp3"></audio>
+ </div>
+</main>
+<script src="js/categories.js"></script>
+<script src="js/commission-page.js"></script>
+<script src="js/commission-stars.js"></script>
+</body>
+</html>
